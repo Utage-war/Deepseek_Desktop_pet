@@ -1,0 +1,416 @@
+{
+ "anchor_in_original_px": [
+  257.0,
+  600.0
+ ],
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "pivot_orig_px": [
+    257.0,
+    600.0
+   ]
+  },
+  {
+   "name": "body",
+   "parent": "root",
+   "pivot_orig_px": [
+    257.0,
+    385.0
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "body",
+   "pivot_orig_px": [
+    257.0,
+    305.0
+   ]
+  },
+  {
+   "name": "arm_r",
+   "parent": "body",
+   "pivot_orig_px": [
+    195.0,
+    363.0
+   ]
+  },
+  {
+   "name": "arm_l",
+   "parent": "body",
+   "pivot_orig_px": [
+    317.0,
+    363.0
+   ]
+  },
+  {
+   "name": "ear_r",
+   "parent": "head",
+   "pivot_orig_px": [
+    138.0,
+    204.0
+   ]
+  },
+  {
+   "name": "ear_l",
+   "parent": "head",
+   "pivot_orig_px": [
+    382.0,
+    197.0
+   ]
+  },
+  {
+   "name": "hair_back_r",
+   "parent": "head",
+   "pivot_orig_px": [
+    205.0,
+    115.0
+   ]
+  },
+  {
+   "name": "hair_back_l",
+   "parent": "head",
+   "pivot_orig_px": [
+    297.0,
+    115.0
+   ]
+  },
+  {
+   "name": "hair_strand_r",
+   "parent": "head",
+   "pivot_orig_px": [
+    165.0,
+    309.0
+   ]
+  },
+  {
+   "name": "hair_strand_l",
+   "parent": "head",
+   "pivot_orig_px": [
+    343.0,
+    296.0
+   ]
+  },
+  {
+   "name": "ahoge",
+   "parent": "head",
+   "pivot_orig_px": [
+    195.0,
+    62.0
+   ]
+  },
+  {
+   "name": "tail",
+   "parent": "root",
+   "pivot_orig_px": [
+    322.0,
+    530.0
+   ]
+  },
+  {
+   "name": "leg_r",
+   "parent": "root",
+   "pivot_orig_px": [
+    200.0,
+    492.0
+   ]
+  },
+  {
+   "name": "leg_l",
+   "parent": "root",
+   "pivot_orig_px": [
+    312.0,
+    492.0
+   ]
+  }
+ ],
+ "slots_back_to_front": [
+  "slot_hair_back_r",
+  "slot_hair_back_l",
+  "slot_tail",
+  "slot_leg_r",
+  "slot_leg_l",
+  "slot_body",
+  "slot_arm_r",
+  "slot_arm_l",
+  "slot_ear_r",
+  "slot_ear_l",
+  "slot_hair_strand_r",
+  "slot_hair_strand_l",
+  "slot_face",
+  "slot_ahoge"
+ ],
+ "displays": {
+  "hair_back_r": {
+   "slot": "slot_hair_back_r",
+   "bone": "hair_back_r",
+   "source": "正头发_左后片.png",
+   "crop": [
+    6,
+    143,
+    711,
+    1668
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.3659723178271876,
+    0.32131797839624954,
+    -0.9189772867187597,
+    36.23282450156285,
+    -1.6085332570312514
+   ]
+  },
+  "hair_back_l": {
+   "slot": "slot_hair_back_l",
+   "bone": "hair_back_l",
+   "source": "正头发_右后片.png",
+   "crop": [
+    595,
+    139,
+    1357,
+    1685
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.3659723178271876,
+    0.32131797839624954,
+    -0.9189772867187597,
+    36.23282450156285,
+    -1.6085332570312514
+   ]
+  },
+  "tail": {
+   "slot": "slot_tail",
+   "bone": "tail",
+   "source": "尾巴组件_透明底.png",
+   "crop": [
+    10,
+    20,
+    250,
+    201
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    1.0,
+    1.0,
+    290.0,
+    377.0,
+    0.0
+   ]
+  },
+  "leg_r": {
+   "slot": "slot_leg_r",
+   "bone": "leg_r",
+   "source": "腿部组件_透明底.png",
+   "crop": [
+    317,
+    726,
+    619,
+    1473
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.19254334095140624,
+    0.17869248466312498,
+    111.80985872890625,
+    350.6674462289063,
+    0.2723990285156251
+   ]
+  },
+  "leg_l": {
+   "slot": "slot_leg_l",
+   "bone": "leg_l",
+   "source": "腿部组件_透明底.png",
+   "crop": [
+    858,
+    729,
+    1195,
+    1476
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.19254334095140624,
+    0.17869248466312498,
+    111.80985872890625,
+    350.6674462289063,
+    0.2723990285156251
+   ]
+  },
+  "body": {
+   "slot": "slot_body",
+   "bone": "body",
+   "source": "身体主体组件_透明底.png",
+   "crop": [
+    99,
+    224,
+    1437,
+    1352
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.23560488088321568,
+    0.2333,
+    69.13896717578126,
+    236.26545526406252,
+    -0.13286707500000006
+   ]
+  },
+  "arm_r": {
+   "slot": "slot_arm_r",
+   "bone": "arm_r",
+   "source": "右臂.png",
+   "crop": [
+    40,
+    48,
+    175,
+    146
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    1.0,
+    1.0,
+    28.0,
+    297.0,
+    0.0
+   ]
+  },
+  "arm_l": {
+   "slot": "slot_arm_l",
+   "bone": "arm_l",
+   "source": "左臂.png",
+   "crop": [
+    29,
+    46,
+    155,
+    157
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    1.0,
+    1.0,
+    273.0,
+    291.0,
+    0.0
+   ]
+  },
+  "ear_r": {
+   "slot": "slot_ear_r",
+   "bone": "ear_r",
+   "source": "头饰-鲸鳍右耳.png",
+   "crop": [
+    0,
+    0,
+    623,
+    602
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.18820229,
+    0.12140904,
+    52.31471,
+    175.34681,
+    12.25447
+   ]
+  },
+  "ear_l": {
+   "slot": "slot_ear_l",
+   "bone": "ear_l",
+   "source": "头饰_鲸鳍左耳.png",
+   "crop": [
+    814,
+    401,
+    1522,
+    956
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.14585703305687542,
+    0.15719739892156073,
+    235.87755584531183,
+    141.2043451796877,
+    -7.757208813281228
+   ]
+  },
+  "hair_strand_r": {
+   "slot": "slot_hair_strand_r",
+   "bone": "hair_strand_r",
+   "source": "正头发_左发丝.png",
+   "crop": [
+    364,
+    851,
+    538,
+    1086
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.3659723178271876,
+    0.32131797839624954,
+    -0.9189772867187597,
+    36.23282450156285,
+    -1.6085332570312514
+   ]
+  },
+  "hair_strand_l": {
+   "slot": "slot_hair_strand_l",
+   "bone": "hair_strand_l",
+   "source": "正头发_右发丝.png",
+   "crop": [
+    807,
+    822,
+    988,
+    1088
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.3659723178271876,
+    0.32131797839624954,
+    -0.9189772867187597,
+    36.23282450156285,
+    -1.6085332570312514
+   ]
+  },
+  "face_front": {
+   "slot": "slot_face",
+   "bone": "head",
+   "source": "正头发_前片3.png",
+   "crop": [
+    0,
+    0,
+    1233,
+    1089
+   ],
+   "flip_h": false,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.2463,
+    0.2463,
+    104.13714988515626,
+    50.037149885156246,
+    0
+   ]
+  },
+  "ahoge": {
+   "slot": "slot_ahoge",
+   "bone": "ahoge",
+   "source": "正头发_呆毛 (2).png",
+   "crop": [
+    454,
+    6,
+    751,
+    207
+   ],
+   "flip_h": true,
+   "orig_transform_sx_sy_tx_ty_rot": [
+    0.32397,
+    0.32595,
+    33.31819,
+    9.97171,
+    0.12444
+   ]
+  }
+ },
+ "not_included": {
+  "正头发_透明底.png": "完整后发合并层（=左后片+右后片+左发丝+右发丝+呆毛 的并集），绑骨使用拆分后的各片，未收入图集避免重复绘制",
+  "手臂(自然放置).png / 手臂(招手).png": "旧手臂已被原画手臂 右臂.png / 左臂.png 替换，不再收入图集"
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "whale-menu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "鲸鱼女仆桌宠 · 内置 Vue 菜单面板前端（控制面板 + 知识库对话框），由桌宠进程内 Qt WebEngine 承载",
+  "scripts": {
+    "build:web": "vite build",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "marked": "^18.4.5",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.6"
+  }
+}

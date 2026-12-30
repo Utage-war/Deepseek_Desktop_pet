@@ -1,0 +1,396 @@
+{
+  "format": "whale-pet-rig",
+  "version": 1,
+  "name": "鲸鱼女仆_后视图",
+  "description": "由 后视图/ 下 7 张透明底 PNG 配准并绑定的 2D 刚性切件骨架；rig 坐标=原图三视图后视区(955,5)-(1445,620) 放大 2 倍后整体平移 (+26,+12)，画布 1032×1254。hair_back 下半段纵向压缩到 72% 以露出裙摆。",
+  "coordinate_system": {
+    "units": "px",
+    "origin": "top-left",
+    "x": "right",
+    "y": "down",
+    "positive_rotation": "clockwise",
+    "rig_space_source_box_in_original": [
+      955,
+      5,
+      1445,
+      620
+    ],
+    "rig_space_upscale": 2,
+    "rig_space_offset": [
+      26,
+      12
+    ]
+  },
+  "canvas": {
+    "width": 1032,
+    "height": 1254
+  },
+  "root": "root",
+  "anchor": [
+    479,
+    1234
+  ],
+  "textures": {
+    "hair_back": {
+      "file": "hair_back_short.png",
+      "size": [
+        1063,
+        1184
+      ]
+    },
+    "hair_front": {
+      "file": "../../后视图/后头发_身前片_透明底.png",
+      "size": [
+        1373,
+        1717
+      ]
+    },
+    "ahoge": {
+      "file": "../../后视图/后头发_呆毛_透明底.png",
+      "size": [
+        1063,
+        1184
+      ]
+    },
+    "ears": {
+      "file": "../../后视图/后视_鲸鳍耳_透明底.png",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "bow": {
+      "file": "../../后视图/后视_白色蝴蝶结_透明底.png",
+      "size": [
+        1536,
+        1536
+      ]
+    },
+    "lower": {
+      "file": "../../后视图/后视_下半身_透明底.png",
+      "size": [
+        1773,
+        1330
+      ]
+    },
+    "tail": {
+      "file": "../../后视图/尾巴组件_透明底.png",
+      "size": [
+        322,
+        196
+      ]
+    }
+  },
+  "edits": {
+    "hair_back": {
+      "source": "../../后视图/后头发_身后片_透明底.png",
+      "output": "hair_back_short.png",
+      "method": "smooth_vertical_compress_below_seam",
+      "k": 0.72,
+      "seam_rig_y": 600.0,
+      "band_rig_y": 90.0,
+      "note": "接缝以上（发带/蓝蝴蝶结/头顶）像素不变；接缝以下平滑纵向压缩到 k，发尾上移露出裙摆"
+    }
+  },
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "pivot": [
+        479,
+        1234
+      ],
+      "tip": [
+        479,
+        1190
+      ],
+      "rest_rotation": 0.0,
+      "length": 44.0,
+      "description": "地面锚点：两鞋底中点；平移=整只桌宠移动/起跳"
+    },
+    {
+      "name": "hip",
+      "parent": "root",
+      "pivot": [
+        476,
+        817
+      ],
+      "tip": [
+        476,
+        764
+      ],
+      "rest_rotation": 0.0,
+      "length": 53.0,
+      "description": "骨盆/裙腰中心；承载下半身、躯干与尾巴"
+    },
+    {
+      "name": "spine",
+      "parent": "hip",
+      "pivot": [
+        476,
+        802
+      ],
+      "tip": [
+        478,
+        717
+      ],
+      "rest_rotation": 0.0,
+      "length": 85.02,
+      "description": "腰→胸主干；腰部蝴蝶结挂在其上"
+    },
+    {
+      "name": "neck",
+      "parent": "spine",
+      "pivot": [
+        478,
+        717
+      ],
+      "tip": [
+        479,
+        686
+      ],
+      "rest_rotation": 0.0,
+      "length": 31.02,
+      "description": "脖颈短骨；头部经它挂在躯干上"
+    },
+    {
+      "name": "head",
+      "parent": "neck",
+      "pivot": [
+        479,
+        686
+      ],
+      "tip": [
+        484,
+        192
+      ],
+      "rest_rotation": 0.0,
+      "length": 494.03,
+      "description": "头部（后发+发带+蓝蝴蝶结整张身后片）；绕颈根旋转=歪头"
+    },
+    {
+      "name": "ahoge",
+      "parent": "head",
+      "pivot": [
+        564,
+        122
+      ],
+      "tip": [
+        561,
+        27
+      ],
+      "rest_rotation": 0.0,
+      "length": 95.05,
+      "description": "呆毛；绕发根旋转=弹跳晃动"
+    },
+    {
+      "name": "ear_L",
+      "parent": "head",
+      "pivot": [
+        216,
+        444
+      ],
+      "tip": [
+        68,
+        491
+      ],
+      "rest_rotation": 0.0,
+      "length": 155.28,
+      "description": "左鲸鳍耳；绕耳根旋转=扇动"
+    },
+    {
+      "name": "ear_R",
+      "parent": "head",
+      "pivot": [
+        732,
+        444
+      ],
+      "tip": [
+        914,
+        488
+      ],
+      "rest_rotation": 0.0,
+      "length": 187.24,
+      "description": "右鲸鳍耳；绕耳根旋转=扇动"
+    },
+    {
+      "name": "hair_front",
+      "parent": "head",
+      "pivot": [
+        482,
+        702
+      ],
+      "tip": [
+        485,
+        1057
+      ],
+      "rest_rotation": 0.0,
+      "length": 355.01,
+      "description": "身前片（浅蓝波浪发尾层）；绕顶部发根旋转=发尾摆动"
+    },
+    {
+      "name": "bow",
+      "parent": "spine",
+      "pivot": [
+        473,
+        842
+      ],
+      "tip": [
+        466,
+        997
+      ],
+      "rest_rotation": 0.0,
+      "length": 155.16,
+      "description": "腰后白色大蝴蝶结；绕结心旋转=飘带摆动"
+    },
+    {
+      "name": "tail",
+      "parent": "hip",
+      "pivot": [
+        481,
+        900
+      ],
+      "tip": [
+        829,
+        965
+      ],
+      "rest_rotation": 0.0,
+      "length": 354.02,
+      "description": "鲸尾（整张刚性片）；绕尾根旋转=摆尾"
+    }
+  ],
+  "slots": [
+    {
+      "z": 0,
+      "name": "ear_L",
+      "bone": "ear_L",
+      "texture": "ears",
+      "matrix": [
+        0.416825,
+        -0.051549,
+        0.051549,
+        0.416825,
+        83.348,
+        314.538
+      ],
+      "description": "左耳：在头发后面，仅外侧可见",
+      "src_rect": [
+        97,
+        506,
+        618,
+        518
+      ]
+    },
+    {
+      "z": 1,
+      "name": "ear_R",
+      "bone": "ear_R",
+      "texture": "ears",
+      "matrix": [
+        0.410961,
+        0.057757,
+        -0.057757,
+        0.410961,
+        636.607,
+        347.605
+      ],
+      "description": "右耳：在头发后面，仅外侧可见",
+      "src_rect": [
+        824,
+        506,
+        617,
+        518
+      ]
+    },
+    {
+      "z": 2,
+      "name": "hair_front",
+      "bone": "hair_front",
+      "texture": "hair_front",
+      "matrix": [
+        0.630738,
+        -0.004721,
+        0.004721,
+        0.630738,
+        58.999,
+        15.242
+      ],
+      "description": "身前片浅蓝发尾层：在最后层，被下半身挡住"
+    },
+    {
+      "z": 3,
+      "name": "lower",
+      "bone": "hip",
+      "texture": "lower",
+      "matrix": [
+        0.366808,
+        0.008196,
+        -0.008196,
+        0.366808,
+        142.85,
+        763.95
+      ],
+      "description": "下半身：裙+腿+鞋（单张）；挡住身前片，被后发挡住"
+    },
+    {
+      "z": 4,
+      "name": "hair_back",
+      "bone": "head",
+      "texture": "hair_back",
+      "matrix": [
+        0.9161,
+        -0.0,
+        0.0,
+        0.9161,
+        8.5,
+        30.3
+      ],
+      "description": "后头发身后片：含发带与蓝蝴蝶结；挡住下半身（下半段纵向压缩 k=0.72，露出裙摆）"
+    },
+    {
+      "z": 5,
+      "name": "ahoge",
+      "bone": "ahoge",
+      "texture": "ahoge",
+      "matrix": [
+        0.78697,
+        0.006868,
+        -0.006868,
+        0.78697,
+        73.0,
+        29.0
+      ],
+      "description": "呆毛：压在发带前方"
+    },
+    {
+      "z": 6,
+      "name": "tail",
+      "bone": "tail",
+      "texture": "tail",
+      "matrix": [
+        2.0001,
+        0.000698,
+        -0.000698,
+        2.0001,
+        368.7,
+        764.8
+      ],
+      "description": "鲸尾：压在裙/后发前方，被蝴蝶结挡住"
+    },
+    {
+      "z": 7,
+      "name": "bow",
+      "bone": "bow",
+      "texture": "bow",
+      "matrix": [
+        0.230977,
+        0.003225,
+        -0.003225,
+        0.230977,
+        301.6,
+        716.0
+      ],
+      "description": "腰后白色蝴蝶结：最前层，挡住尾巴"
+    }
+  ]
+}
